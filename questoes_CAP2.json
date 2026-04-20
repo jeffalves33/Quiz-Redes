@@ -1,0 +1,652 @@
+[
+  {
+    "id": "CAP2-1",
+    "text": "Qual é a diferença entre arquitetura de rede e arquitetura de aplicação?",
+    "options": [
+      "A arquitetura de rede é fixa para o desenvolvedor e oferece serviços; a arquitetura de aplicação é definida pelo programador e organiza a aplicação nos sistemas finais.",
+      "A arquitetura de rede define a interface gráfica do usuário; a arquitetura de aplicação define os enlaces físicos.",
+      "As duas expressões significam exatamente a mesma coisa.",
+      "A arquitetura de aplicação é fixa pela Internet; a arquitetura de rede é escolhida pelo usuário."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-2",
+    "text": "Ao desenvolver uma nova aplicação de rede para a Internet, onde o software da aplicação deve executar?",
+    "options": [
+      "Somente em roteadores do núcleo da rede.",
+      "Somente em switches Ethernet.",
+      "Em sistemas finais diferentes, como clientes e servidores.",
+      "Apenas em gateways de borda do ISP."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP2-3",
+    "text": "Em uma arquitetura cliente-servidor, qual alternativa está correta?",
+    "options": [
+      "Os clientes se comunicam diretamente entre si e não com o servidor.",
+      "O servidor costuma ficar sempre em funcionamento e ter um endereço IP conhecido.",
+      "O servidor só liga quando um cliente local pede.",
+      "Os clientes obrigatoriamente compartilham o mesmo sistema operacional do servidor."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-4",
+    "text": "Em uma arquitetura P2P, a aplicação depende principalmente de:",
+    "options": [
+      "Grandes datacenters dedicados e sempre ligados.",
+      "Comunicação direta entre pares conectados intermitentemente.",
+      "Um único servidor central com IP fixo.",
+      "Roteadores programáveis na camada de aplicação."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-5",
+    "text": "O que significa dizer que uma arquitetura P2P é autoescalável?",
+    "options": [
+      "Quanto mais pares entram, apenas a carga aumenta.",
+      "Cada novo par só consome recursos e nunca contribui com serviço.",
+      "Cada par pode tanto solicitar quanto oferecer recursos, aumentando a capacidade do sistema.",
+      "A aplicação passa automaticamente de UDP para TCP."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP2-6",
+    "text": "Qual conjunto apresenta três desafios citados para futuras aplicações P2P?",
+    "options": [
+      "ISP amigável, segurança e incentivos.",
+      "HTML, CSS e JavaScript.",
+      "Criptografia quântica, satélites e proxies reversos.",
+      "DNS local, SMTP e cache Web."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-7",
+    "text": "Processos em sistemas finais diferentes se comunicam principalmente por meio de:",
+    "options": [
+      "Troca de sinais elétricos diretamente no barramento do computador.",
+      "Troca de mensagens pela rede de computadores.",
+      "Compartilhamento obrigatório de memória principal.",
+      "Leitura de arquivos locais do outro hospedeiro sem protocolo."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-8",
+    "text": "No contexto de uma sessão de comunicação entre dois processos, quem é o cliente?",
+    "options": [
+      "O processo que inicia a comunicação.",
+      "O processo que sempre usa TCP.",
+      "O processo que sempre roda em notebook.",
+      "O processo que responde por último."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-9",
+    "text": "O que é um socket na visão da camada de aplicação?",
+    "options": [
+      "Um tipo de roteador de borda.",
+      "A interface entre o processo da aplicação e a camada de transporte.",
+      "Um cache Web instalado no navegador.",
+      "Um algoritmo de DNS."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-10",
+    "text": "Para identificar um processo receptor em outro hospedeiro na Internet, são necessárias quais informações?",
+    "options": [
+      "Somente o nome do usuário do sistema remoto.",
+      "Somente o endereço MAC do roteador de borda.",
+      "O endereço do hospedeiro e o número de porta de destino.",
+      "A URL completa e a versão do navegador."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP2-11",
+    "text": "Uma aplicação de rede é dita aberta quando:",
+    "options": [
+      "Seu protocolo é especificado publicamente, por exemplo em um RFC, permitindo implementações independentes interoperáveis.",
+      "Ela só funciona em código-fonte aberto hospedado em servidor FTP.",
+      "Ela usa exclusivamente UDP.",
+      "Seu cliente e servidor precisam ser escritos pela mesma pessoa."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-12",
+    "text": "Na prática, qual padrão de consultas DNS é citado como mais comum?",
+    "options": [
+      "Todas as consultas são recursivas entre todos os servidores.",
+      "A consulta do hospedeiro ao DNS local é recursiva, e as demais costumam ser iterativas.",
+      "Todas as consultas são feitas apenas em broadcast.",
+      "O DNS não utiliza consultas, apenas respostas em cache."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-13",
+    "text": "Quais são as quatro dimensões gerais de serviços que um protocolo de transporte pode oferecer às aplicações?",
+    "options": [
+      "Roteamento, comutação, endereçamento e sincronização.",
+      "Transferência confiável de dados, vazão, temporização e segurança.",
+      "Compressão, cache, autenticação visual e replicação.",
+      "Latência, IP, máscara de sub-rede e TTL."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-14",
+    "text": "O que caracteriza um serviço de transferência confiável de dados?",
+    "options": [
+      "Os dados podem chegar duplicados, desde que rápidos.",
+      "Os dados chegam correta e completamente ao processo destinatário.",
+      "Os dados chegam apenas se houver cache local.",
+      "Os dados sempre chegam em multicast."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-15",
+    "text": "Uma aplicação sensível à largura de banda é aquela que:",
+    "options": [
+      "Requer uma vazão mínima para funcionar adequadamente.",
+      "Só funciona com criptografia SSL.",
+      "Não tolera qualquer atraso, mas ignora vazão.",
+      "Usa exclusivamente UDP."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-16",
+    "text": "Correio eletrônico, transferência de arquivos e transferências Web são exemplos de aplicações:",
+    "options": [
+      "Elásticas.",
+      "Exclusivamente em tempo real.",
+      "Sem necessidade de porta.",
+      "Dependentes de multicast."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-17",
+    "text": "Qual conjunto descreve corretamente os serviços básicos do TCP?",
+    "options": [
+      "Sem conexão e não confiável.",
+      "Orientado para conexão e confiável.",
+      "Sem estado e sem congestionamento.",
+      "Difusão em rede local e criptografia nativa."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-18",
+    "text": "Qual alternativa descreve corretamente o UDP?",
+    "options": [
+      "É orientado para conexão e garante ordem de entrega.",
+      "É um protocolo leve, sem conexão, sem garantia de entrega e sem controle de congestionamento.",
+      "É um aperfeiçoamento do SSL.",
+      "Só pode ser usado por DNS."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-19",
+    "text": "Segundo o capítulo, os protocolos de transporte da Internet de hoje não fornecem garantias de:",
+    "options": [
+      "Vazão e temporização.",
+      "Endereçamento IP e roteamento.",
+      "Uso de portas e sockets.",
+      "Entrega de páginas HTML."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-20",
+    "text": "Como o SSL é tratado no capítulo?",
+    "options": [
+      "Como um terceiro protocolo de transporte no mesmo nível de TCP e UDP.",
+      "Como um aperfeiçoamento do TCP executado na camada de aplicação.",
+      "Como substituto obrigatório do HTTP.",
+      "Como parte do DNS."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-21",
+    "text": "Um protocolo de camada de aplicação define, entre outros pontos:",
+    "options": [
+      "Somente o endereço IP do servidor.",
+      "Tipos de mensagem, sintaxe, semântica dos campos e regras de troca de mensagens.",
+      "Apenas o layout gráfico do cliente.",
+      "Somente o tamanho da MTU do enlace."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-22",
+    "text": "Uma página Web é constituída de:",
+    "options": [
+      "Apenas um único arquivo HTML, nunca outros objetos.",
+      "Objetos, como HTML, imagens, applets e clipes de vídeo.",
+      "Somente imagens JPEG e nada mais.",
+      "Somente scripts executados no roteador."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-23",
+    "text": "Em um URL, quais são os dois componentes destacados no capítulo?",
+    "options": [
+      "Hostname do servidor e nome do caminho do objeto.",
+      "Endereço MAC e número da VLAN.",
+      "Máscara de rede e gateway padrão.",
+      "Usuário e senha do navegador."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-24",
+    "text": "Qual protocolo de transporte subjacente é usado pelo HTTP?",
+    "options": [
+      "UDP",
+      "TCP",
+      "IPsec",
+      "ICMP"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-25",
+    "text": "Por que o HTTP é chamado de protocolo sem estado?",
+    "options": [
+      "Porque não usa códigos de status.",
+      "Porque o servidor não mantém informação sobre o cliente entre requisições.",
+      "Porque o cliente não usa porta TCP.",
+      "Porque os objetos Web não possuem URL."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-26",
+    "text": "No HTTP não persistente, cada conexão TCP transporta:",
+    "options": [
+      "Vários objetos de páginas diferentes ao mesmo tempo.",
+      "Exatamente uma mensagem de requisição e uma de resposta.",
+      "Somente mensagens de cabeçalho, nunca o corpo.",
+      "Apenas cookies."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-27",
+    "text": "Se uma página possuir 1 arquivo-base HTML e 10 imagens JPEG no mesmo servidor, quantas conexões TCP serão geradas no HTTP não persistente?",
+    "options": [
+      "1",
+      "5",
+      "10",
+      "11"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "CAP2-28",
+    "text": "A estimativa aproximada do tempo para solicitar e receber um arquivo-base HTML por HTTP não persistente é:",
+    "options": [
+      "1 RTT apenas.",
+      "2 RTTs mais o tempo de transmissão do arquivo.",
+      "3 RTTs fixos, sem considerar transmissão.",
+      "Somente o tempo de transmissão do arquivo."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-29",
+    "text": "Nas conexões HTTP persistentes, o servidor:",
+    "options": [
+      "Fecha a conexão após cada objeto enviado.",
+      "Mantém a conexão TCP aberta para requisições e respostas subsequentes.",
+      "Troca automaticamente para UDP após o primeiro objeto.",
+      "Permite somente uma página por conexão, obrigatoriamente."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-30",
+    "text": "A linha de requisição HTTP possui quais três campos?",
+    "options": [
+      "Método, URL e versão do HTTP.",
+      "Host, Date e Server.",
+      "Código de estado, frase e corpo.",
+      "Cookie, cache e proxy."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-31",
+    "text": "Qual método HTTP é semelhante ao GET, mas retorna a resposta sem o objeto requisitado?",
+    "options": [
+      "POST",
+      "HEAD",
+      "PUT",
+      "DELETE"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-32",
+    "text": "O código de status HTTP 301 Moved Permanently indica que:",
+    "options": [
+      "O documento não existe no servidor.",
+      "A requisição está malformada.",
+      "O objeto foi movido permanentemente e o novo URL aparece em Location.",
+      "A versão HTTP do cliente não é suportada."
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP2-33",
+    "text": "No BitTorrent, o mecanismo de incentivo de troca descrito no capítulo é conhecido como:",
+    "options": [
+      "stop-and-wait",
+      "sliding window",
+      "tit-for-tat",
+      "store-and-forward"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP2-34",
+    "text": "Segundo o capítulo, a tecnologia de cookies envolve quatro componentes. Qual alternativa lista corretamente esses componentes?",
+    "options": [
+      "Linha Set-cookie na resposta, linha de cookie na requisição, arquivo de cookie no sistema do usuário e banco de dados no site.",
+      "Somente um arquivo local no navegador.",
+      "Um servidor DNS local, um TLD, um arquivo HTML e um applet.",
+      "Uma porta TCP, uma porta UDP, um roteador e um switch."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-35",
+    "text": "O que é um cache Web (servidor proxy)?",
+    "options": [
+      "Uma entidade que atende requisições HTTP em nome do servidor Web de origem e guarda cópias de objetos requisitados.",
+      "Um tipo de navegador especial sem suporte a TCP.",
+      "Um servidor SMTP intermediário.",
+      "Um mecanismo de roteamento IP."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-36",
+    "text": "No GET condicional, o cabeçalho If-Modified-Since serve para:",
+    "options": [
+      "Forçar o servidor a enviar sempre o objeto inteiro.",
+      "Pedir o objeto somente se ele tiver sido modificado desde a data indicada.",
+      "Trocar automaticamente o método GET por POST.",
+      "Informar ao servidor a porta TCP do cliente."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-37",
+    "text": "Quando um objeto em cache não foi modificado, qual código de status HTTP o servidor pode enviar em resposta a um GET condicional?",
+    "options": [
+      "200 OK",
+      "301 Moved Permanently",
+      "304 Not Modified",
+      "505 HTTP Version Not Supported"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP2-38",
+    "text": "Por que se diz que o FTP envia informações de controle “fora da banda”?",
+    "options": [
+      "Porque usa rádio em vez de cabo.",
+      "Porque usa uma conexão de controle separada da conexão de dados.",
+      "Porque envia controle por UDP e dados por ICMP.",
+      "Porque não usa portas conhecidas."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-39",
+    "text": "Em uma sessão FTP típica, a conexão de controle é aberta na porta ______ do servidor, e a conexão de dados clássica usa a porta ______.",
+    "options": [
+      "21 e 20",
+      "25 e 110",
+      "80 e 53",
+      "53 e 21"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-40",
+    "text": "Qual afirmação sobre o SMTP está correta?",
+    "options": [
+      "É um protocolo de recuperação (pull) de mensagens pelo destinatário.",
+      "É o principal protocolo de e-mail e realiza envio (push) entre servidores de correio.",
+      "Usa UDP na porta 53.",
+      "É usado para obter mensagens do servidor para o cliente final em lugar de POP3 e IMAP em todos os casos."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-41",
+    "text": "Uma limitação histórica destacada do SMTP é que ele:",
+    "options": [
+      "Só aceita conexões persistentes com paralelismo.",
+      "Restringe o corpo das mensagens ao ASCII de 7 bits, exigindo codificação para dados multimídia binários.",
+      "Não permite múltiplos destinatários.",
+      "Não funciona sobre TCP."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-42",
+    "text": "Qual sequência contém apenas comandos SMTP mostrados no capítulo?",
+    "options": [
+      "HELO, MAIL FROM, RCPT TO, DATA e QUIT.",
+      "GET, HEAD, POST e DELETE.",
+      "USER, PASS, LIST e RETR.",
+      "A, NS, MX e CNAME."
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-43",
+    "text": "O POP3 passa por quais três fases?",
+    "options": [
+      "Conexão, roteamento e término.",
+      "Autorização, transação e atualização.",
+      "Criação, replicação e exclusão.",
+      "Consulta, resposta e cache."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-44",
+    "text": "Em DNS, qual tipo de registro é usado para indicar o servidor de correio associado a um nome de domínio?",
+    "options": [
+      "A",
+      "NS",
+      "MX",
+      "CNAME"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP2-45",
+    "text": "No POP3, qual é o principal problema do modo “ler-e-apagar” para um usuário nômade?",
+    "options": [
+      "As mensagens ficam criptografadas para sempre.",
+      "As mensagens ficam distribuídas entre máquinas diferentes e podem não estar disponíveis depois em outro dispositivo.",
+      "O servidor não aceita mais comandos QUIT.",
+      "O usuário perde o acesso à pasta INBOX."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-46",
+    "text": "Qual característica diferencia o IMAP do POP3 segundo o capítulo?",
+    "options": [
+      "O IMAP não mantém estado algum.",
+      "O IMAP mantém estado do usuário entre sessões e permite trabalhar com pastas remotas.",
+      "O IMAP usa apenas UDP.",
+      "O IMAP é um substituto do DNS."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-47",
+    "text": "No e-mail pela Web, a comunicação entre o navegador do usuário e o servidor de correio remoto ocorre via:",
+    "options": [
+      "HTTP",
+      "FTP",
+      "DNS",
+      "ARP"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP2-48",
+    "text": "Qual alternativa descreve corretamente o DNS?",
+    "options": [
+      "É apenas um arquivo local em cada roteador.",
+      "É um banco de dados distribuído em hierarquia de servidores e também um protocolo de camada de aplicação.",
+      "É um protocolo de transporte concorrente do TCP.",
+      "Serve somente para páginas Web, não para e-mail."
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-49",
+    "text": "O protocolo DNS utiliza tipicamente qual protocolo de transporte e qual porta?",
+    "options": [
+      "TCP, porta 80",
+      "UDP, porta 53",
+      "UDP, porta 25",
+      "TCP, porta 110"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP2-50",
+    "text": "Em um DHT circular, cada par rastreia principalmente:",
+    "options": [
+      "Todos os outros pares da rede.",
+      "Somente os servidores raiz e TLD.",
+      "Seu sucessor e predecessor imediatos no círculo.",
+      "Apenas os quatro melhores transmissores do torrent."
+    ],
+    "correct": [
+      2
+    ]
+  }
+]

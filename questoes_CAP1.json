@@ -1,0 +1,932 @@
+[
+  {
+    "id": "CAP1-1",
+    "text": "Segundo o capítulo, uma forma correta de descrever a Internet é como uma infraestrutura que fornece serviços para aplicações distribuídas.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Somente para aplicações locais",
+      "Somente para telefonia"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-2",
+    "text": "No jargão de redes, computadores e outros dispositivos conectados à Internet são chamados principalmente de:",
+    "options": [
+      "Compiladores",
+      "Hospedeiros ou sistemas finais",
+      "Backbones",
+      "Serviços de enlace"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-3",
+    "text": "Quais são os dois tipos mais proeminentes de comutadores de pacotes citados no capítulo?",
+    "options": [
+      "Modems e repetidores",
+      "Firewalls e proxies",
+      "Roteadores e comutadores de camada de enlace",
+      "Hubs e bridges analógicas"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-4",
+    "text": "A sequência de enlaces e comutadores percorrida por um pacote da origem ao destino é chamada de:",
+    "options": [
+      "Cache",
+      "Rota ou caminho",
+      "Sessão",
+      "Broadcast"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-5",
+    "text": "Os principais protocolos da Internet mencionados no capítulo são conhecidos em conjunto como:",
+    "options": [
+      "HTTP/SMTP",
+      "TCP/IP",
+      "DNS/ARP",
+      "FDM/TDM"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-6",
+    "text": "A entidade responsável pelo desenvolvimento de padrões da Internet, como RFCs, é a:",
+    "options": [
+      "ISO",
+      "IEEE 754",
+      "IETF",
+      "NASA"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-7",
+    "text": "Segundo o capítulo, aplicações da Internet como e-mail, Web e VoIP executam principalmente:",
+    "options": [
+      "No núcleo da rede",
+      "Em sistemas finais",
+      "Apenas em roteadores",
+      "Apenas em switches"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-8",
+    "text": "A API da Internet, no contexto do capítulo, especifica:",
+    "options": [
+      "Como um programa solicita que a infraestrutura envie dados a outro programa",
+      "Como montar cabos coaxiais",
+      "Como um roteador troca sua placa de rede",
+      "Como medir somente atraso de propagação"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-9",
+    "text": "Um protocolo de rede define principalmente:",
+    "options": [
+      "Somente os endereços IP válidos",
+      "O formato e a ordem das mensagens, além das ações associadas ao envio e recebimento",
+      "Apenas a velocidade física do enlace",
+      "Somente a interface gráfica das aplicações"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-10",
+    "text": "No capítulo, os termos 'hospedeiro' e 'sistema final' são tratados como:",
+    "options": [
+      "Conceitos opostos",
+      "Sinônimos",
+      "Termos obsoletos e inválidos",
+      "Tipos de protocolo"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-11",
+    "text": "Informalmente, clientes tendem a ser dispositivos do usuário final, enquanto servidores tendem a ser máquinas mais poderosas que armazenam e distribuem conteúdo.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Só vale para redes móveis",
+      "Só vale para satélites"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-12",
+    "text": "A rede física que conecta um sistema final ao primeiro roteador é chamada de:",
+    "options": [
+      "Rede de transporte",
+      "Rede de acesso",
+      "Camada de aplicação",
+      "Rede troncal óptica global"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-13",
+    "text": "No acesso DSL residencial, o modem DSL usa tipicamente:",
+    "options": [
+      "Fibra dedicada até a casa",
+      "A linha telefônica existente em par trançado",
+      "Somente rádio de longo alcance",
+      "Cabo submarino direto"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-14",
+    "text": "No DSL, o equipamento geralmente localizado na central telefônica que agrega conexões dos assinantes é o:",
+    "options": [
+      "CMTS",
+      "ONT",
+      "DSLAM",
+      "OLT"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-15",
+    "text": "Segundo o capítulo, a linha telefônica no DSL pode conduzir simultaneamente:",
+    "options": [
+      "Somente voz",
+      "Somente dados downstream",
+      "Dados e sinais telefônicos tradicionais em faixas de frequência diferentes",
+      "Somente dados upstream"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-16",
+    "text": "Quando downstream e upstream possuem taxas diferentes, o acesso é chamado de:",
+    "options": [
+      "Simétrico",
+      "Assimétrico",
+      "Determinístico",
+      "Virtual"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-17",
+    "text": "No acesso à Internet a cabo, HFC significa:",
+    "options": [
+      "Host Frame Channel",
+      "Hybrid Fiber-Coaxial",
+      "High Frequency Circuit",
+      "Hyper Fast Core"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-18",
+    "text": "Uma característica importante do acesso a cabo destacada no capítulo é que ele é:",
+    "options": [
+      "Um meio dedicado por usuário em todos os trechos",
+      "Um meio de transmissão compartilhado",
+      "Sempre full-duplex sem competição",
+      "Baseado apenas em satélite"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-19",
+    "text": "A tecnologia FTTH busca levar até a residência:",
+    "options": [
+      "Somente o par trançado",
+      "Somente TV analógica",
+      "Fibra óptica",
+      "Somente rádio Wi‑Fi"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-20",
+    "text": "Na arquitetura FTTH com PON descrita no capítulo, o terminal na residência é chamado de:",
+    "options": [
+      "ONT",
+      "CMTS",
+      "DSLAM",
+      "IMP"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-21",
+    "text": "Em LANs corporativas e universitárias, a tecnologia de acesso predominante mencionada é:",
+    "options": [
+      "Token Ring",
+      "Ethernet",
+      "X.25",
+      "Frame Relay"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-22",
+    "text": "Segundo o capítulo, usuários em uma LAN sem fio Wi‑Fi normalmente precisam estar a que ordem de distância do ponto de acesso?",
+    "options": [
+      "Alguns metros ou dezenas de metros",
+      "Algumas centenas de quilômetros",
+      "Exatamente 36 mil km",
+      "Não há limite físico relevante"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-23",
+    "text": "O capítulo afirma que a tecnologia 3G oferece acesso remoto à Internet por pacotes comutados a velocidades que:",
+    "options": [
+      "Não ultrapassam 56 kbit/s",
+      "Ultrapassam 1 Mbit/s",
+      "São sempre maiores que 1 Gbit/s",
+      "São inferiores às do discado em qualquer caso"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-24",
+    "text": "Segundo o capítulo, o LTE tem potencial para alcançar velocidades superiores a:",
+    "options": [
+      "10 kbit/s",
+      "100 kbit/s",
+      "10 Mbit/s",
+      "10 Gbit/s em todos os casos"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-25",
+    "text": "Meios físicos como fibra óptica, par trançado e cabo coaxial pertencem à categoria de meios:",
+    "options": [
+      "Não guiados",
+      "Guiados",
+      "Virtuais",
+      "Sem camada física"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-26",
+    "text": "O par de fios de cobre trançado é valorizado no capítulo por ser:",
+    "options": [
+      "O meio guiado mais caro e raro",
+      "O meio guiado mais barato e mais usado",
+      "Exclusivo para enlaces submarinos",
+      "Imune a qualquer interferência eletromagnética"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-27",
+    "text": "Qual meio é descrito como imune à interferência eletromagnética, com baixíssima atenuação de sinal e muito difícil de derivar?",
+    "options": [
+      "Par trançado",
+      "Cabo coaxial",
+      "Fibra óptica",
+      "Rádio terrestre"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-28",
+    "text": "Satélites geoestacionários permanecem aproximadamente a que altitude acima da Terra, segundo o capítulo?",
+    "options": [
+      "36 km",
+      "360 km",
+      "3.600 km",
+      "36.000 km"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "CAP1-29",
+    "text": "Na comutação de pacotes, mensagens longas são normalmente divididas em:",
+    "options": [
+      "Janelas",
+      "Pacotes",
+      "Circuitos",
+      "Faixas de frequência"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-30",
+    "text": "Se um pacote tem L bits e é enviado por um enlace de taxa R bits/s, o tempo de transmissão é:",
+    "options": [
+      "R/L",
+      "L/R",
+      "L+R",
+      "L-R"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-31",
+    "text": "Na transmissão armazena-e-reenvia, um roteador pode começar a transmitir um pacote em um enlace de saída:",
+    "options": [
+      "Assim que recebe o primeiro bit",
+      "Somente após receber o pacote inteiro",
+      "Antes de receber qualquer bit",
+      "Apenas se houver circuito reservado"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-32",
+    "text": "Nas redes de comutação de circuitos, os recursos ao longo do caminho são:",
+    "options": [
+      "Reservados durante a sessão",
+      "Sempre compartilhados sem reserva",
+      "Usados só em rajadas",
+      "Criados apenas no destino"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-33",
+    "text": "Um circuito em um enlace pode ser implementado por:",
+    "options": [
+      "Somente IP",
+      "FDM ou TDM",
+      "HTTP ou SMTP",
+      "DNS ou DHCP"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-34",
+    "text": "Na Internet, quando um enlace está congestionado, um pacote enviado sem reserva de recursos pode:",
+    "options": [
+      "Ignorar filas automaticamente",
+      "Esperar em um buffer e sofrer atraso",
+      "Converter-se em circuito",
+      "Eliminar o roteador seguinte"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-35",
+    "text": "Os quatro atrasos nodais mais importantes citados no capítulo são:",
+    "options": [
+      "Aplicação, sessão, apresentação e física",
+      "Processamento, fila, transmissão e propagação",
+      "DNS, HTTP, TCP e IP",
+      "FDM, TDM, DSL e LTE"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-36",
+    "text": "Qual atraso depende da distância entre dois roteadores e da velocidade de propagação do meio?",
+    "options": [
+      "Atraso de fila",
+      "Atraso de processamento",
+      "Atraso de propagação",
+      "Atraso de sessão"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-37",
+    "text": "A intensidade de tráfego usada no capítulo para analisar o atraso de fila é dada por:",
+    "options": [
+      "R/La",
+      "La/R",
+      "L+a+R",
+      "L/Ra²"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-38",
+    "text": "Segundo a 'regra de ouro' apresentada, o sistema deve ser projetado de forma que a intensidade de tráfego:",
+    "options": [
+      "Seja sempre maior que 1",
+      "Não seja maior que 1",
+      "Seja exatamente igual a zero",
+      "Seja sempre infinita"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-39",
+    "text": "Quando a fila tem capacidade finita e chega um pacote com a fila cheia, o que ocorre?",
+    "options": [
+      "O pacote é sempre comprimido",
+      "O pacote é descartado",
+      "O enlace dobra sua capacidade",
+      "O pacote vira datagrama óptico"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-40",
+    "text": "Sem considerar atrasos de fila e supondo N enlaces homogêneos, o capítulo dá o atraso fim a fim como:",
+    "options": [
+      "N(dproc + dtrans + dprop)",
+      "dproc + dtrans + dprop",
+      "N(L/R²)",
+      "La/R + dprop"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-41",
+    "text": "Em uma transferência fim a fim sem tráfego interveniente relevante, a vazão costuma ser limitada por:",
+    "options": [
+      "O enlace de menor taxa no caminho",
+      "A maior distância física do trajeto",
+      "O número de camadas do protocolo",
+      "O tamanho do cabeçalho Ethernet apenas"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-42",
+    "text": "A pilha de protocolos da Internet apresentada no capítulo possui quantas camadas?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-43",
+    "text": "Qual das alternativas apresenta corretamente as cinco camadas da pilha da Internet, da mais alta para a mais baixa?",
+    "options": [
+      "Aplicação, transporte, rede, enlace, física",
+      "Aplicação, sessão, transporte, enlace, física",
+      "Transporte, aplicação, rede, enlace, física",
+      "Aplicação, transporte, sessão, rede, física"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-44",
+    "text": "Uma vantagem importante da arquitetura em camadas destacada no capítulo é:",
+    "options": [
+      "Eliminar toda complexidade do sistema",
+      "Impedir qualquer atualização",
+      "Fornecer modularidade e facilitar mudanças na implementação de serviços",
+      "Dispensar protocolos"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-45",
+    "text": "Na ordem de encapsulamento da origem para a rede, uma mensagem de aplicação torna-se, respectivamente:",
+    "options": [
+      "Quadro, segmento, datagrama",
+      "Segmento, datagrama, quadro",
+      "Datagrama, quadro, segmento",
+      "Pacote, circuito, quadro"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-46",
+    "text": "Um malware que precisa de interação do usuário para infectar o aparelho, como a abertura de um anexo malicioso, é chamado de:",
+    "options": [
+      "Worm",
+      "Spoofer",
+      "Vírus",
+      "Sniffer"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-47",
+    "text": "Um malware capaz de entrar em um aparelho sem interação do usuário e se espalhar pela rede é chamado de:",
+    "options": [
+      "Worm",
+      "Cookie",
+      "Proxy",
+      "Firewall"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-48",
+    "text": "Qual dos itens abaixo é citado como uma categoria de ataque DoS no capítulo?",
+    "options": [
+      "Ataque de vulnerabilidade",
+      "Troca de chave óptica",
+      "Multiplexação temporal ofensiva",
+      "Encapsulamento reverso"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-49",
+    "text": "Um receptor passivo que grava cópias de pacotes transmitidos é chamado de:",
+    "options": [
+      "Repetidor",
+      "Analisador de pacote (packet sniffer)",
+      "Balanceador de carga",
+      "Circuit switch"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-50",
+    "text": "Quem é apontado no capítulo como inventor da World Wide Web entre 1989 e 1991 no CERN?",
+    "options": [
+      "Robert Kahn",
+      "Tim Berners-Lee",
+      "Paul Baran",
+      "Leonard Kleinrock"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-51",
+    "text": "Em um browser, qual o formato utilizado para acessar um servidor HTTP quando a porta não é padronizada?",
+    "options": [
+      "http://servidor.com.br:123",
+      "http://servidor.com.br@123",
+      "http://123:servidor.com.br",
+      "http://123@servidor.com.br",
+      "https://servidor.com.br/123"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-52",
+    "text": "Quais das respostas abaixo não fazem parte do protocolo HTTP?",
+    "options": [
+      "200 OK",
+      "301 Moved Permanently",
+      "400 Bad Request",
+      "404 Not Found",
+      "600 User not Logged In"
+    ],
+    "correct": [
+      4
+    ]
+  },
+  {
+    "id": "CAP1-53",
+    "text": "Quantas camadas possui a arquitetura de camadas TCP/IP?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "CAP1-54",
+    "text": "Qual das alternativas abaixo não é uma camada do modelo TCP/IP?",
+    "options": [
+      "Camada de Aplicação",
+      "Camada de Transporte",
+      "Camada de Rede",
+      "Camada de Enlace",
+      "Camada de Transmissão"
+    ],
+    "correct": [
+      4
+    ]
+  },
+  {
+    "id": "CAP1-55",
+    "text": "Qual das alternativas abaixo não é o nome dado ao conjunto de dados em uma determinada camada?",
+    "options": [
+      "Mensagem",
+      "Segmento",
+      "Datagrama",
+      "Quadro",
+      "Elemento"
+    ],
+    "correct": [
+      4
+    ]
+  },
+  {
+    "id": "CAP1-56",
+    "text": "Qual técnica possibilita que um único canal de comunicação seja compartilhado entre múltiplas entidades?",
+    "options": [
+      "Multiplexação",
+      "Modulação de fase",
+      "Modulação analógica",
+      "Modulação digital",
+      "Nenhuma das anteriores"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-57",
+    "text": "Qual das alternativas abaixo não é um tipo de atraso?",
+    "options": [
+      "Atraso de processamento",
+      "Atraso de fila",
+      "Atraso de distribuição",
+      "Atraso de transmissão",
+      "Atraso de propagação"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-58",
+    "text": "Dentre as alternativas abaixo, qual não é um protocolo de camada de aplicação?",
+    "options": [
+      "TCP",
+      "HTTP",
+      "HTTPS",
+      "SMTP",
+      "POP3"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-59",
+    "text": "Dentre as alternativas abaixo, qual não é um protocolo de camada de transporte?",
+    "options": [
+      "SMTP",
+      "TCP",
+      "UDP",
+      "SCTP",
+      "Nenhum dos anteriores"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-60",
+    "text": "Dentre as alternativas abaixo, qual protocolo de camada de aplicação não utiliza obrigatoriamente o TCP?",
+    "options": [
+      "HTTP",
+      "HTTPS",
+      "IMAP",
+      "DNS",
+      "POP3"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "CAP1-61",
+    "text": "Qual dentre os abaixo não é um método do protocolo HTTP?",
+    "options": [
+      "POST",
+      "PULL",
+      "PUT",
+      "GET",
+      "HEAD"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-62",
+    "text": "Quantas conexões são utilizadas pelo protocolo FTP para controle e transferência de arquivos?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "Nenhum dos anteriores"
+    ],
+    "correct": [
+      1
+    ]
+  },
+  {
+    "id": "CAP1-63",
+    "text": "Dentre as alternativas abaixo, qual não é um tipo de registro DNS?",
+    "options": [
+      "NS",
+      "A",
+      "AAAA",
+      "MX",
+      "BNAME"
+    ],
+    "correct": [
+      4
+    ]
+  },
+  {
+    "id": "CAP1-64",
+    "text": "Dentre as alternativas abaixo, qual dos serviços não é oferecido pelo TCP?",
+    "options": [
+      "Encriptação",
+      "Transferência confiável de dados",
+      "Controle de congestionamento",
+      "Ordenação",
+      "Nenhum dos anteriores"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-65",
+    "text": "Dentre as alternativas abaixo, qual dos serviços abaixo é oferecido pelo UDP?",
+    "options": [
+      "Conexão",
+      "Controle de congestionamento",
+      "Ordenação",
+      "Encriptação",
+      "Nenhum dos anteriores"
+    ],
+    "correct": [
+      4
+    ]
+  },
+  {
+    "id": "CAP1-66",
+    "text": "Um socket é uma interface entre quais camadas?",
+    "options": [
+      "Transporte e Enlace",
+      "Rede e Física",
+      "Aplicação e Rede",
+      "Aplicação e Transporte",
+      "Aplicação e Enlace"
+    ],
+    "correct": [
+      3
+    ]
+  },
+  {
+    "id": "CAP1-67",
+    "text": "Qual o padrão de codificação de caracteres utilizado pelo HTTP?",
+    "options": [
+      "ASCII",
+      "ASN.1",
+      "XML",
+      "VHDL",
+      "JSON"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-68",
+    "text": "Qual a porta padrão utilizada por um servidor HTTP?",
+    "options": [
+      "8080",
+      "5060",
+      "80",
+      "20",
+      "22"
+    ],
+    "correct": [
+      2
+    ]
+  },
+  {
+    "id": "CAP1-69",
+    "text": "O que é uma rede de computadores?",
+    "options": [
+      "Um conjunto de computadores interconectados que podem trocar dados e compartilhar recursos",
+      "Um tipo de software utilizado para troca de dados",
+      "Um dispositivo utilizado para mostrar informações de um microcomputador",
+      "Uma caixa física que protege os dados trocados por um computador",
+      "Nenhuma das anteriores"
+    ],
+    "correct": [
+      0
+    ]
+  },
+  {
+    "id": "CAP1-70",
+    "text": "Quantas camadas possui a arquitetura de camadas OSI?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct": [
+      1
+    ]
+  }
+]
